@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+*.log
+error.log
+api/__pycache__/
+webapp/node_modules/
+webapp/dist/
+webapp/.env

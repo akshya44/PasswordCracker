@@ -1,0 +1,21 @@
+﻿Loading test dataset and models...
+
+--- Entropy-Only Model ---
+Accuracy : 0.7001
+Precision: 0.7142
+Recall   : 0.6430
+F1-Score : 0.6490
+
+--- Logistic Regression Model ---
+Accuracy : 0.9704
+Precision: 0.9661
+Recall   : 0.9736
+F1-Score : 0.9695
+
+--- Random Forest Model ---
+Accuracy : 0.9812
+Precision: 0.9779
+Recall   : 0.9831
+F1-Score : 0.9803
+
+Evaluation completed. Confusion matrices saved to current directory.

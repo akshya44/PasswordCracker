@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-black text-[#ededed] antialiased selection:bg-indigo-500/30 selection:text-white;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+
+  /* Premium Bento Box Card */
+  .bento-card {
+    @apply bg-[#0a0a0a] border border-white/[0.08] rounded-2xl p-6 relative overflow-hidden transition-all duration-300;
+  }
+
+  .bento-card:hover {
+    @apply border-white/[0.15] bg-[#0c0c0c];
+  }
+
+  /* Sleek Input */
+  .sleek-input {
+    @apply bg-transparent border-b-2 border-white/20 focus:border-indigo-500 text-white font-mono px-0 py-4 text-2xl outline-none transition-all placeholder-white/20;
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom Webkit Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: black;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
